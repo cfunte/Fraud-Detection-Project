@@ -1,5 +1,5 @@
 # Fraud-Detection-Project
-A deep learning fraud detection project using the NeurIPS 2022 Dataset
+A deep learning fraud detection project using the NeurIPS 2022 Dataset, utilizing Python in Google Colab
 
 Project Creators: Catherine Funte, Hamilton Hewlett, and Hunter Clayton
 
